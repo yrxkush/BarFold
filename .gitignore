@@ -1,0 +1,28 @@
+# Local Swift builds and module caches
+/build/
+/.build/
+/DerivedData/
+/ModuleCache/
+/.newcache/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+
+# Generated app bundles and distribution artifacts
+*.app/
+*.dSYM/
+*.iconset/
+*.dmg
+*.pkg
+*.zip
+
+# Personal preferences, local secrets and signing material
+original-v*.json
+*.p12
+*.p8
+*.key
+*.keychain-db
+*.provisionprofile
+*.mobileprovision
+.env
+.env.*
